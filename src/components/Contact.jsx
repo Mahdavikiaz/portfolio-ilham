@@ -279,7 +279,7 @@ export default function Contact() {
                             setFormData({ ...formData, name: e.target.value })
                             if (errors.name) setErrors({ ...errors, name: '' })
                           }}
-                          placeholder="e.g. Nadia Pratama"
+                          placeholder="e.g. Mahdavikiaz"
                           className="w-full border border-white/10 bg-[#0A0A0A] px-4 py-3 text-sm text-[#F4F4F0] placeholder:text-[#5E5E5E] focus:outline-none focus:border-[#D49B4B] transition-colors duration-150"
                         />
                         {errors.name && (
