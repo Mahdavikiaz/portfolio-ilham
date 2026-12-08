@@ -4,7 +4,6 @@ import { BookOpen, ArrowUpRight, X, FileText } from 'lucide-react'
 import { portfolioData } from '../data/portfolioData'
 import EditorialHeader from './ui/EditorialHeader'
 import SpotlightCard from './ui/SpotlightCard'
-import CopyButton from './ui/CopyButton'
 import { EASE_DRAWER, EASE_OUT, VIEWPORT_CONFIG } from './ui/motionTokens'
 
 export default function Publication() {
@@ -49,11 +48,14 @@ export default function Publication() {
           <SpotlightCard className="p-7 sm:p-10 lg:p-12">
             <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
               <div className="max-w-4xl space-y-6">
-                {/* Category Badge */}
+                {/* Category Badge & DOI */}
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="inline-flex items-center gap-2 border border-[#D49B4B]/45 bg-[#D49B4B]/10 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-[#D49B4B]">
                     <BookOpen className="w-3.5 h-3.5" />
                     {pub.categoryBadge}
+                  </span>
+                  <span className="border border-white/10 bg-[#0A0A0A] px-3 py-1.5 font-mono text-[11px] tracking-[0.08em] text-[#A3A3A3]">
+                    DOI: {pub.doi}
                   </span>
                 </div>
 
@@ -81,30 +83,26 @@ export default function Publication() {
 
               {/* Interactive Controls */}
               <div className="flex flex-wrap lg:flex-col items-start lg:items-end gap-3 shrink-0 pt-2 lg:pt-0">
+                <a
+                  href={pub.journalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-2.5 bg-[#D49B4B] px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0A0A0A] transition-all duration-150 ease-out hover:bg-[#e2aa5b] active:scale-[0.97]"
+                >
+                  <BookOpen className="w-3.5 h-3.5" />
+                  <span>READ JOURNAL</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+
                 <button
                   type="button"
                   onClick={() => setDrawerOpen(true)}
-                  className="group inline-flex items-center gap-2.5 bg-[#D49B4B] px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0A0A0A] transition-all duration-150 ease-out hover:bg-[#e2aa5b] active:scale-[0.97] cursor-pointer"
+                  className="group inline-flex items-center gap-2.5 border border-white/15 bg-[#161616] px-5 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-[#F4F4F0] transition-all duration-150 ease-out hover:border-[#D49B4B]/60 hover:text-[#D49B4B] active:scale-[0.97] cursor-pointer"
                 >
                   <FileText className="w-3.5 h-3.5" />
                   <span>PREVIEW ABSTRACT</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </button>
-
-                <CopyButton
-                  value={pub.citation}
-                  label="COPY CITATION"
-                  copiedLabel="Citation copied to clipboard"
-                  className="px-4 py-2.5"
-                />
               </div>
-            </div>
-
-            {/* Subtle Citation Preview Strip */}
-            <div className="mt-10 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <p className="font-mono text-xs text-[#5E5E5E] leading-relaxed">
-                <span className="text-[#A3A3A3]">CITATION:</span> {pub.citation}
-              </p>
             </div>
           </SpotlightCard>
         </motion.div>
@@ -190,12 +188,16 @@ export default function Publication() {
                 </div>
               </div>
 
-              <div className="mt-10 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
-                <CopyButton
-                  value={pub.citation}
-                  label="COPY CITATION"
-                  copiedLabel="Citation copied"
-                />
+              <div className="mt-10 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <a
+                  href={pub.journalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-2 bg-[#D49B4B] px-4 py-2 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0A0A0A] transition-all duration-150 ease-out hover:bg-[#e2aa5b] active:scale-[0.97]"
+                >
+                  <span>READ JOURNAL</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
                 <button
                   type="button"
                   onClick={() => setDrawerOpen(false)}

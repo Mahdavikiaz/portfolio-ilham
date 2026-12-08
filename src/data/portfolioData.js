@@ -102,11 +102,13 @@ export const portfolioData = {
     titleLine1: 'PUBLISHED LEGAL',
     titleLine2: 'RESEARCH & SCHOLASTIC WORK',
     categoryBadge: 'INTERNATIONAL JOURNAL PUBLICATION • 2025',
+    doi: '10.55927/jlca.v4i2.14559',
+    journalUrl: 'https://doi.org/10.55927/jlca.v4i2.14559',
     title:
       'The Implementation of Restorative Justice in Overcoming Prison Overcapacity is Reviewed from the Criminal Procedure Law (Cirebon Class 1 Prison Study)',
     tags: ['Criminal Procedure Law', 'Restorative Justice', 'Empirical Legal Study'],
     citation:
-      'Purwanto, I. (2025). "The Implementation of Restorative Justice in Overcoming Prison Overcapacity is Reviewed from the Criminal Procedure Law (Cirebon Class 1 Prison Study)." International Journal Publication.',
+      'Purwanto, I. (2025). "The Implementation of Restorative Justice in Overcoming Prison Overcapacity is Reviewed from the Criminal Procedure Law (Cirebon Class 1 Prison Study)." International Journal Publication. https://doi.org/10.55927/jlca.v4i2.14559',
     studyOverview: {
       context:
         'An empirical legal examination evaluating how restorative justice mechanisms operate within Indonesia’s criminal procedure framework to mitigate institutional overcapacity at Cirebon Class 1 Correctional Facility.',
