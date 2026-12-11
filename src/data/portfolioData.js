@@ -42,10 +42,12 @@ export const portfolioData = {
       location: 'DKI Jakarta, Indonesia',
       sector: 'Government Institution',
       responsibilities: [
-        'Reviewed and evaluated Standard Operating Procedures (SOPs) for personnel administration to ensure procedural clarity and regulatory alignment.',
-        'Conducted legal reviews of institutional legal and personnel documents to verify regulatory compliance and policy conformity.',
-        'Performed human resources and legal analyses across internal operations to support data-driven administrative and compliance decisions.',
-        'Compiled and organized a structured inventory of official legal documents to streamline record tracking and retrieval.',
+        'Proofread and verified the legality of draft Decisions (SK) from Central BPS regarding employee promotions, civil servant appointments, and retirements, checking both official formatting standards (Bookman Old Style font, spacing, and dates) and the validity of legal provisions still in effect.',
+        'Updated and validated thousands of employee administrative records in the SIMPEG personnel system, including National Identification Numbers (NIK), Family Cards (KK), Taxpayer Identification Numbers (NPWP), BPJS Kesehatan and Ketenagakerjaan details, and bank account numbers.',
+        'Drafted official response letters to Central BPS regarding employee training programs by applying standard Indonesian grammar and government agency correspondence rules.',
+        'Processed and entered monthly and annual employee performance score summaries to prepare Credit Point Assessments (PAK) used as the basis for promotion eligibility.',
+        'Verified the operational status of 1,500 to 5,000 business entities and SMEs ahead of the 2026 Economic Census through Google Maps checks and field surveys, and recorded the results in the MATCHAPRO application.',
+        'Served as a committee member and minute-taker during a 4-day 2026 Economic Census Staff Training session, and assisted senior leadership as an aide during the Civil Servant Oath of Office Ceremony at BPS Provinsi DKI Jakarta.',
       ],
     },
     {
